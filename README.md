@@ -2,7 +2,7 @@
 
 **Fuel your links. Power your shortcodes. Redirect, track, and manage URLs — all from one powerful dashboard.**
 
-[![Download](https://img.shields.io/badge/download-v1.0.1-blue.svg)](https://github.com/gataurus/link-reactor/releases/latest)
+[![Download](https://img.shields.io/badge/download-v1.0.3-blue.svg)](https://github.com/gataurus/link-reactor/releases/latest)
 [![WP Directory](https://img.shields.io/badge/WordPress-Directory-brightgreen.svg)](https://wordpress.org/plugins/link-reactor)
 [![License](https://img.shields.io/badge/license-GPL%20v2-green.svg)](LICENSE)
 [![PHP](https://img.shields.io/badge/PHP-7.4+-purple.svg)](https://php.net)
@@ -30,9 +30,39 @@ Full feature list: [link-reactor.com](https://link-reactor.com/)
 
 ---
 
-## 🆕 What's new in v1.0.1
+## 🆕 What's new in v1.0.3
 
-🔧 **Maintenance release — hardening, speed, and UX polish.**
+🛠️ **Code editor tools, a syntax checker and layout fixes.**
+
+**Code editor**
+- 📋 Added Copy, Clear, Validate and Fullscreen buttons to the shortcode code field
+- ✅ Added an HTML/CSS/JS validator that reports problems with line numbers
+- ⌨️ The code is validated while typing, and saving is blocked while syntax errors remain, with a message naming the first problem
+- ⚡ Ctrl/Cmd+Enter runs the check; Escape leaves fullscreen
+- 📐 The editor matches the width of the other form fields and fills the screen in fullscreen mode
+
+**Fixes**
+- 🐛 Fixed non-ASCII shortcode slugs
+- 🐛 Restored space to the Key and Title columns
+- 🐛 Resolved a Plugin Check error and five warnings
+
+### Previous releases
+
+**v1.0.2** — 🔧 Release hardening and bug fixes.
+- ♾️ Fixed editing links/shortcodes loaded after the first 20 items (infinite scroll)
+- 🗑️ Deleting a link now also removes its click statistics records
+- 🔁 Admin actions now redirect after processing, so refreshing the page no longer repeats them
+- 💾 Settings changes redirect after saving; invalid redirect types and URL prefixes are rejected
+- 🌐 Removed the global locale switch that could change the language of the whole site/admin
+- 🏷️ Fixed the plugin version constant so cache-busting uses the actual version
+- 🎨 Restricted plugin CSS/JS to the plugin screens
+- 🧹 Removed unused legacy AJAX handlers from the free build
+- 🛡️ Added conflict protection: the free version skips loading while Link Reactor PRO is active
+- 🧩 Removed the broken class-based uninstall callback; data retention is documented in uninstall.php
+- 🔍 Removed duplicate front-end redirect lookup
+- 📝 Added suggested privacy policy text for click-tracking data
+
+**v1.0.1** — 🔧 Maintenance release — hardening, speed, and UX polish.
 - 🛡️ Added permission checks to all admin actions
 - 🔐 Replaced inline JS with safer confirmation dialogs
 - 🚀 Faster redirects — direct key lookup instead of scanning all links
@@ -46,7 +76,7 @@ Full feature list: [link-reactor.com](https://link-reactor.com/)
 
 ## 📥 Download
 
-**[Download latest release (v1.0.1)](https://github.com/gataurus/link-reactor/releases/latest)**
+**[Download latest release (v1.0.3)](https://github.com/gataurus/link-reactor/releases/latest)**
 
 Or install directly from WordPress admin: **Plugins → Add New → search "Link Reactor"**
 
