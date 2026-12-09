@@ -2,7 +2,7 @@
 
 **Fuel your links. Power your shortcodes. Redirect, track, and manage URLs — all from one powerful dashboard.**
 
-[![Download](https://img.shields.io/badge/download-v1.0.3-blue.svg)](https://github.com/gataurus/link-reactor/releases/latest)
+[![Download](https://img.shields.io/badge/download-v1.0.4-blue.svg)](https://github.com/gataurus/link-reactor/releases/latest)
 [![WP Directory](https://img.shields.io/badge/WordPress-Directory-brightgreen.svg)](https://wordpress.org/plugins/link-reactor)
 [![License](https://img.shields.io/badge/license-GPL%20v2-green.svg)](LICENSE)
 [![PHP](https://img.shields.io/badge/PHP-7.4+-purple.svg)](https://php.net)
@@ -19,6 +19,7 @@
 ## 🚀 Features
 
 - 🔄 **Smart Redirects** — 301, 302, 307 redirects with custom URL prefixes
+- 🎛️ **Multi-Prefix per Link** — one link key, several prefixes (`/go/`, `/ref/`, `/promo/`, …) with a visual prefix builder
 - 🎯 **Clean URLs** — Remove prefixes entirely for short links (`yoursite.com/sale`)
 - 📈 **Click Tracking** — Detailed logs with IP, UA, referrer, and device type
 - 🧱 **Shortcode Blocks** — Embed custom HTML, JS, or CSS anywhere
@@ -30,23 +31,21 @@ Full feature list: [link-reactor.com](https://link-reactor.com/)
 
 ---
 
-## 🆕 What's new in v1.0.3
+## 🆕 What's new in v1.0.4
 
-🛠️ **Code editor tools, a syntax checker and layout fixes.**
+🔗 **Multi-prefix support per link key and a visual URL prefix builder.**
 
-**Code editor**
-- 📋 Added Copy, Clear, Validate and Fullscreen buttons to the shortcode code field
-- ✅ Added an HTML/CSS/JS validator that reports problems with line numbers
-- ⌨️ The code is validated while typing, and saving is blocked while syntax errors remain, with a message naming the first problem
-- ⚡ Ctrl/Cmd+Enter runs the check; Escape leaves fullscreen
-- 📐 The editor matches the width of the other form fields and fills the screen in fullscreen mode
-
-**Fixes**
-- 🐛 Fixed non-ASCII shortcode slugs
-- 🐛 Restored space to the Key and Title columns
-- 🐛 Resolved a Plugin Check error and five warnings
+- 🎛️ **Visual URL prefix builder** in the link form — toggle the global prefix, use a direct link (`/key`), or add any number of custom prefixes (`/ref/`, `/promo/`, etc.) under a single link key
+- 🔄 **Full redirect support** across all configured prefixes for the same key, with unified click tracking
+- 🗄️ **Schema upgrade** — `custom_trigger` column expanded to `varchar(255)`, with automatic migration on existing installations
 
 ### Previous releases
+
+**v1.0.3** — 🛠️ Code editor tools, a syntax checker and layout fixes.
+- 📋 Copy, Clear, Validate and Fullscreen buttons in the shortcode code field
+- ✅ HTML/CSS/JS validator with line-numbered errors; saving is blocked while errors remain
+- ⌨️ Ctrl/Cmd+Enter runs the check; Escape leaves fullscreen
+- 🐛 Fixed non-ASCII shortcode slugs, restored space to Key/Title columns, resolved a Plugin Check error and five warnings
 
 **v1.0.2** — 🔧 Release hardening and bug fixes.
 - ♾️ Fixed editing links/shortcodes loaded after the first 20 items (infinite scroll)
@@ -76,7 +75,7 @@ Full feature list: [link-reactor.com](https://link-reactor.com/)
 
 ## 📥 Download
 
-**[Download latest release (v1.0.3)](https://github.com/gataurus/link-reactor/releases/latest)**
+**[Download latest release (v1.0.4)](https://github.com/gataurus/link-reactor/releases/latest)**
 
 Or install directly from WordPress admin: **Plugins → Add New → search "Link Reactor"**
 
